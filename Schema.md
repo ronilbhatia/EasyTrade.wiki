@@ -24,7 +24,7 @@
 | created_at  | string    | not null                       |
 | updated_at  | string    | not null                       |
 
-### Exchange
+### Exchanges
 
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
