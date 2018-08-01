@@ -52,3 +52,13 @@
 | stock_id    | integer   | not null, indexed, foreign key |
 | created_at  | string    | not null                       |
 | updated_at  | string    | not null                       |
+
+### Followers Table
+
+| column name | data type | details                        |
+|-------------|-----------|--------------------------------|
+| id          | integer   | not null, primary key          |
+| follower_id | integer   | not null, indexed, foreign key |
+| followee_id | integer   | not null, indexed, foreign key |
+| created_at  | string    | not null                       |
+| updated_at  | string    | not null                       |
