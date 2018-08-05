@@ -6,5 +6,14 @@
   * Smooth, bug-free navigation
   * Adequate and appropriate seeds to demonstrate the feature
 * Asset/Stock Detail
+  * Adequate styling
+  * Smooth, bug-free navigation
+  * Adequate and appropriate seeds to demonstrate the feature
 * Watchlist
+  * Adequate styling
+  * Smooth, bug-free navigation
+  * Adequate and appropriate seeds to demonstrate the feature
 * Asset/Stock Search
+  * Adequate styling
+  * Smooth, bug-free navigation
+  * Adequate and appropriate seeds to demonstrate the feature
