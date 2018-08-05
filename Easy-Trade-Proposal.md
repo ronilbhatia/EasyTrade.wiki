@@ -5,8 +5,7 @@ Welcome to the Easy-Trade wiki!
 [Easy-Trade Heroku]()
 
 + [MVP list](mvp-list)
-+ [Schema](schema)
-+ [Routes](routes)
++ [Database Schema](database-schema)
++ [Frontend Routes and Components](frontend-routes-and-components)
++ [Backend Routes](backend-routes)
 + [Sample State](sample-state)
-+ [Component Hierarchy](component-hierarchy)
-+ [Wireframes](wireframes)
