@@ -17,6 +17,7 @@
 | id          | integer   | not null, primary key          |
 | name        | string    | not null                       |
 | ticker      | string    | not null, indexed, unique      |
+| max_shares  | integer   | not null                       |
 | ceo         | string    |                                |
 | hq_location | string    |                                |
 | exchange_id | string    | not null, indexed, foreign_key |
