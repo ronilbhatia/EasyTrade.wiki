@@ -1,8 +1,6 @@
 ## HTML
   * `GET /` `StaticPagesController#root`
-------------------------------------------------------------------------
 ## API Endpoints
-----------------------------------------------------------------------
 ### `users`
   * `GET /api/users` - returns id, username and email of each User for the User Search feature
   * `POST /api/users` - sign up
