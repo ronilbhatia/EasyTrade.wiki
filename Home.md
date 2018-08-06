@@ -1,4 +1,4 @@
-Welcome to the Easy-Trade wiki!
+Welcome to the EasyTrade wiki!
 
 # Easy-Trade Proposal
 
