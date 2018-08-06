@@ -8,10 +8,10 @@ The following routes, defined in `App`, will render components between `NavBar` 
 
 * `/`
   
-(if not logged in)
+  * (if not logged in)
   * `Splash`
 
-  (if logged in)
+  * (if logged in)
   * `HistoryChartShow`
   * `NewsIndex`
     * `NewsIndexItem`
