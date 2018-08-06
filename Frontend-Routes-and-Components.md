@@ -6,12 +6,10 @@
 
 The following routes, defined in `App`, will render components between `NavBar` and `Footer`.
 
-* `/`
-  
-  * (if not logged in)
+* `/` (not logged in)
   * `Splash`
 
-  * (if logged in)
+* `/` (logged in)
   * `HistoryChartShow`
   * `NewsIndex`
     * `NewsIndexItem`
