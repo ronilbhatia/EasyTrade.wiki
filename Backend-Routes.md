@@ -7,7 +7,7 @@
 
 ### `session`
   * `POST /api/session` - log in
-  * `DELETE /api/users` - log out
+  * `DELETE /api/session` - log out
 
 ### `stocks`
   * `GET /api/stocks` - returns relevant stocks (filtered by data/params
