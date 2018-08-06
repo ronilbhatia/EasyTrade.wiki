@@ -22,4 +22,7 @@
 ### `stockWatches`
   * `GET /api/users/:id/stock-watches` - returns all stocks watched by a user
   * `POST /api/users/:id/stock-watches` - adds stock to user's watchlist
-  * `DELETE /api/users/:id/stock-watches` - remove's stock from user's watchlist
+  * `DELETE /api/users/:id/stock-watches` - removes stock from user's watchlist
+
+### `collections`
+  * `GET /api/stocks/:ticker/collections` - returns all collections stock is included in
