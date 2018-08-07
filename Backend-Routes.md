@@ -11,10 +11,10 @@
   * `DELETE /api/session` - log out
 
 ### `stocks`
-  * `GET /api/stocks` - returns relevant stocks (filtered by data/params
+  * `GET /api/stocks` - returns relevant stocks (filtered by data/params)
   * `GET /api/stocks/:ticker` - returns a stock
 
-### `transactions` (don't need to route through userId)
+### `transactions`
   * `GET /api/transactions` - returns all of current user's transactions
   * `POST /api/transactions` - adds current user transaction
   * `PATCH /api/transactions` - edits current user transaction
