@@ -16,9 +16,9 @@ EasyTrade, a Robinhood clone, is an investing application that allows users to p
 ### 4. Asset/Stock Detail (8/11/2018, 2 days)
   * Stocks have a chart showing their price fluctuation over time
   * Stocks have news feed below price chart showing articles relevant to the Company itself or the industry it operates in
+  * Data reflects the real-time value of stocks
   * Adequate styling
   * Smooth, bug-free navigation
-  * Adequate and appropriate seeds to demonstrate the feature
 ### 5. Ownerships/Watchlist (8/13/2018, 2 days)
   * Logged in users can purchase/sell stocks and add stocks they are interested in to their watchlist
   * Adequate styling
@@ -28,5 +28,4 @@ EasyTrade, a Robinhood clone, is an investing application that allows users to p
   * Users can search for stocks through text to find the stock's information and price chart
   * Adequate styling
   * Smooth, bug-free navigation
-  * Adequate and appropriate seeds to demonstrate the feature
 ### 7. Production README (8/16/2018, 0.5 days)
