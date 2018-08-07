@@ -44,7 +44,7 @@
       1: {
         id: 1,
         username: "Warren Buffett",
-        imgUrl: "https://s3.amazonaws.com/easytrade/filename" (activeStorage & AWS tutorial in full stack curriculum)
+        imgUrl: "https://s3.amazonaws.com/easytrade/filename"
       },
       2: {
         id: 2,
